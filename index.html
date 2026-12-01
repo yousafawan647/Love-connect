@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LoveConnect — Find Someone Who Makes Life Beautiful</title>
+  <meta name="description" content="LoveConnect is a premium international dating platform for meaningful relationships. Demo frontend with fictional profiles." />
+  <meta name="theme-color" content="#5c1a2b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="#home" class="logo" data-page="home" aria-label="LoveConnect home">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 28S3 20.2 3 11.6C3 7.4 6.2 4.5 9.9 4.5c2.5 0 4.7 1.3 6.1 3.4 1.4-2.1 3.6-3.4 6.1-3.4 3.7 0 6.9 2.9 6.9 7.1C29 20.2 16 28 16 28z" fill="currentColor"/>
+        </svg>
+        <span>Love<em>Connect</em></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <a href="#home" data-page="home" class="nav-link">Home</a>
+        <a href="#discover" data-page="discover" class="nav-link">Discover</a>
+        <a href="#matches" data-page="matches" class="nav-link">Matches <span class="badge" id="navMatchCount" hidden>0</span></a>
+        <a href="#membership" data-page="membership" class="nav-link">Membership</a>
+        <div class="nav-actions-mobile">
+          <button class="btn btn-primary btn-block" data-open-auth="login" type="button">Login</button>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="plan-pill" id="planPill" hidden></span>
+        <button class="btn btn-ghost" id="authBtn" data-open-auth="login" type="button">Login</button>
+        <button class="btn btn-primary btn-small" data-open-auth="signup" type="button" id="joinBtn">Join Free</button>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav" type="button">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HOME ============ -->
+    <section class="page" data-page-section="home" id="page-home">
+
+      <div class="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow"><span class="dot"></span> Thoughtful dating, worldwide</span>
+            <h1>Find Someone Who <em>Makes Life</em> Beautiful.</h1>
+            <p class="lead">LoveConnect brings together genuine, verified people from over 120 countries who are looking for something real. Meaningful conversations, thoughtful matches and relationships built to last.</p>
+            <div class="hero-cta">
+              <button class="btn btn-primary btn-large" data-open-auth="signup" type="button">Create Account</button>
+              <button class="btn btn-outline btn-large" data-page="discover" type="button">Explore Profiles</button>
+            </div>
+            <ul class="hero-trust">
+              <li><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg> Verified profiles</li>
+              <li><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg> Private &amp; secure</li>
+              <li><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.9-8-11a4.5 4.5 0 018-2.7A4.5 4.5 0 0120 10c0 6.1-8 11-8 11z"/></svg> Real connections</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-photo-main">
+              <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1000&q=80" alt="A happy couple laughing together outdoors" loading="eager" />
+            </div>
+            <div class="hero-photo-small">
+              <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80" alt="A couple sharing a quiet moment at sunset" loading="eager" />
+            </div>
+            <div class="float-card float-card-a">
+              <div class="float-icon">♥</div>
+              <div><strong>It's a match!</strong><span>Sofia &amp; James · Milan</span></div>
+            </div>
+            <div class="float-card float-card-b">
+              <div class="float-stars">★★★★★</div>
+              <div><strong>4.9 / 5</strong><span>Member satisfaction</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-strip">
+        <div class="container stats-grid">
+          <div><strong data-count="2400000">0</strong><span>Members worldwide</span></div>
+          <div><strong data-count="120">0</strong><span>Countries</span></div>
+          <div><strong data-count="38000">0</strong><span>Success stories</span></div>
+          <div><strong data-count="98" data-suffix="%">0</strong><span>Verified profiles</span></div>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head center">
+            <span class="eyebrow">How it works</span>
+            <h2>Three simple steps to something real</h2>
+            <p>We keep things elegant and intentional, so you can focus on the people who matter.</p>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <div class="step-num">01</div>
+              <h3>Create your profile</h3>
+              <p>Share your story, your passions and what you are looking for. A few honest details go a long way.</p>
+            </article>
+            <article class="step">
+              <div class="step-num">02</div>
+              <h3>Discover compatible people</h3>
+              <p>Browse curated profiles, filter by age and location, and like the people who catch your attention.</p>
+            </article>
+            <article class="step">
+              <div class="step-num">03</div>
+              <h3>Connect with confidence</h3>
+              <p>When interest is mutual, start a conversation in a respectful, safe and private environment.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tint">
+        <div class="container">
+          <div class="section-head split">
+            <div>
+              <span class="eyebrow">Featured members</span>
+              <h2>Meet people worth getting to know</h2>
+            </div>
+            <button class="btn btn-outline" data-page="discover" type="button">View all profiles →</button>
+          </div>
+          <div class="profile-grid" id="featuredGrid"></div>
+          <p class="demo-note">All profiles shown on this site are fictional demo profiles created for a portfolio project.</p>
+        </div>
+      </section>
+
+      <section class="section" id="safety">
+        <div class="container">
+          <div class="section-head center">
+            <span class="eyebrow">Trust &amp; Safety</span>
+            <h2>Your safety is part of the experience</h2>
+            <p>We built LoveConnect around respect, privacy and genuine connection from the very first message.</p>
+          </div>
+          <div class="safety-grid">
+            <article class="safety-card">
+              <div class="safety-icon"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+              <h3>Profile verification</h3>
+              <p>Photo and identity checks help ensure the people you meet are who they say they are.</p>
+            </article>
+            <article class="safety-card">
+              <div class="safety-icon"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></div>
+              <h3>Privacy by design</h3>
+              <p>You decide what to share and who sees it. Your personal details are never sold.</p>
+            </article>
+            <article class="safety-card">
+              <div class="safety-icon"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4V5z"/><path d="M8 9h8M8 12h5"/></svg></div>
+              <h3>Respectful community</h3>
+              <p>Our moderation team and reporting tools keep conversations kind and free of harassment.</p>
+            </article>
+            <article class="safety-card">
+              <div class="safety-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+              <h3>24/7 support</h3>
+              <p>A dedicated safety team is always available if something does not feel right.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tint">
+        <div class="container">
+          <div class="section-head center">
+            <span class="eyebrow">Love stories</span>
+            <h2>Stories that began with a hello</h2>
+            <p>Illustrative demo testimonials, written for this portfolio project.</p>
+          </div>
+          <div class="testimonials">
+            <figure class="quote">
+              <div class="stars">★★★★★</div>
+              <blockquote>"I was tired of endless swiping. Here, every conversation felt intentional. We met in Lisbon six months ago and have not stopped talking since."</blockquote>
+              <figcaption>
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&h=200&q=80" alt="Portrait of Marta, demo testimonial" />
+                <div><strong>Marta &amp; Daniel</strong><span>Lisbon, Portugal</span></div>
+              </figcaption>
+            </figure>
+            <figure class="quote">
+              <div class="stars">★★★★★</div>
+              <blockquote>"The verification badges made me feel safe from day one. I found someone who shares my love of travel and quiet Sunday mornings."</blockquote>
+              <figcaption>
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&h=200&q=80" alt="Portrait of Aaron, demo testimonial" />
+                <div><strong>Aaron &amp; Leila</strong><span>Toronto, Canada</span></div>
+              </figcaption>
+            </figure>
+            <figure class="quote">
+              <div class="stars">★★★★★</div>
+              <blockquote>"Elegant, calm and genuinely different. Within a week I had meaningful conversations with people who actually wanted to talk."</blockquote>
+              <figcaption>
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&h=200&q=80" alt="Portrait of Hana, demo testimonial" />
+                <div><strong>Hana &amp; Kenji</strong><span>Osaka, Japan</span></div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="container cta-inner">
+          <h2>Your next chapter could start today.</h2>
+          <p>Join for free and start exploring thoughtful profiles in minutes.</p>
+          <button class="btn btn-gold btn-large" data-open-auth="signup" type="button">Create Your Free Account</button>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============ DISCOVER ============ -->
+    <section class="page" data-page-section="discover" id="page-discover" hidden>
+      <div class="page-head">
+        <div class="container">
+          <span class="eyebrow">Discover</span>
+          <h1>Meet someone new</h1>
+          <p>Browse fictional demo profiles from around the world. Tap the heart to like someone.</p>
+        </div>
+      </div>
+
+      <div class="container">
+        <form class="filters" id="filtersForm" autocomplete="off" aria-label="Profile filters">
+          <div class="filter">
+            <label for="filterSearch">Search</label>
+            <input type="search" id="filterSearch" placeholder="Name or interest" />
+          </div>
+          <div class="filter">
+            <label for="filterLocation">Location</label>
+            <select id="filterLocation"><option value="all">All locations</option></select>
+          </div>
+          <div class="filter">
+            <label for="filterGender">Show me</label>
+            <select id="filterGender">
+              <option value="all">Everyone</option>
+              <option value="woman">Women</option>
+              <option value="man">Men</option>
+            </select>
+          </div>
+          <div class="filter filter-range">
+            <label>Age range: <strong id="ageLabel">18 – 60</strong></label>
+            <div class="range-wrap">
+              <div class="range-track" id="rangeTrack"></div>
+              <input type="range" id="ageMin" min="18" max="60" value="18" aria-label="Minimum age" />
+              <input type="range" id="ageMax" min="18" max="60" value="60" aria-label="Maximum age" />
+            </div>
+          </div>
+          <div class="filter">
+            <label for="filterSort">Sort by</label>
+            <select id="filterSort">
+              <option value="featured">Featured</option>
+              <option value="age-asc">Age: low to high</option>
+              <option value="age-desc">Age: high to low</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </div>
+          <button type="button" class="btn btn-ghost reset-btn" id="resetFilters">Reset</button>
+        </form>
+
+        <div class="results-bar">
+          <p id="resultsCount" aria-live="polite"></p>
+          <p class="likes-left" id="likesLeft"></p>
+        </div>
+
+        <div class="profile-grid" id="discoverGrid"></div>
+
+        <div class="empty-state" id="discoverEmpty" hidden>
+          <div class="empty-icon">♡</div>
+          <h3>No profiles match your filters</h3>
+          <p>Try widening the age range or choosing a different location.</p>
+          <button class="btn btn-primary" id="emptyReset" type="button">Clear filters</button>
+        </div>
+        <p class="demo-note">All profiles are fictional demo profiles. Photos are used for demonstration only.</p>
+      </div>
+    </section>
+
+    <!-- ============ MATCHES ============ -->
+    <section class="page" data-page-section="matches" id="page-matches" hidden>
+      <div class="page-head">
+        <div class="container">
+          <span class="eyebrow">Matches</span>
+          <h1>Your liked profiles</h1>
+          <p>People you have liked appear here. When someone likes you back, you will see a mutual match.</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="matches-toolbar" id="matchesToolbar">
+          <div class="match-stats">
+            <div><strong id="statLiked">0</strong><span>Liked</span></div>
+            <div><strong id="statMutual">0</strong><span>Mutual matches</span></div>
+          </div>
+          <div class="match-tabs" role="tablist" aria-label="Match filters">
+            <button class="tab active" data-match-filter="all" role="tab" type="button">All</button>
+            <button class="tab" data-match-filter="mutual" role="tab" type="button">Mutual</button>
+            <button class="tab" data-match-filter="pending" role="tab" type="button">Pending</button>
+          </div>
+          <button class="btn btn-ghost" id="clearMatches" type="button">Clear all</button>
+        </div>
+
+        <div class="profile-grid" id="matchesGrid"></div>
+
+        <div class="empty-state" id="matchesEmpty" hidden>
+          <div class="empty-icon">♡</div>
+          <h3>No matches yet</h3>
+          <p>Head to Discover and like a few profiles. They will show up here.</p>
+          <button class="btn btn-primary" data-page="discover" type="button">Discover profiles</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MEMBERSHIP ============ -->
+    <section class="page" data-page-section="membership" id="page-membership" hidden>
+      <div class="page-head">
+        <div class="container">
+          <span class="eyebrow">Membership</span>
+          <h1>Choose the experience that suits you</h1>
+          <p>Start free, upgrade whenever you are ready. Demo pricing only, no payment is taken.</p>
+          <div class="billing-toggle" role="group" aria-label="Billing period">
+            <button type="button" class="active" data-billing="monthly">Monthly</button>
+            <button type="button" data-billing="yearly">Yearly <span class="save">Save 30%</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="pricing-grid">
+
+          <article class="price-card" data-plan="free">
+            <div class="plan-name">Free</div>
+            <p class="plan-tag">Begin your journey</p>
+            <div class="price"><span class="currency">$</span><span class="amount" data-monthly="0" data-yearly="0">0</span><span class="per">/ month</span></div>
+            <ul class="features">
+              <li>Create a profile</li>
+              <li>Browse all profiles</li>
+              <li>5 likes in total</li>
+              <li>Basic filters</li>
+              <li class="off">See who liked you</li>
+              <li class="off">Priority support</li>
+            </ul>
+            <button class="btn btn-outline btn-block plan-btn" data-choose="free" type="button">Start Free</button>
+          </article>
+
+          <article class="price-card featured" data-plan="gold">
+            <div class="ribbon">Most Popular</div>
+            <div class="plan-name gold">Gold</div>
+            <p class="plan-tag">More connections, more confidence</p>
+            <div class="price"><span class="currency">$</span><span class="amount" data-monthly="19" data-yearly="13">19</span><span class="per">/ month</span></div>
+            <ul class="features">
+              <li>Everything in Free</li>
+              <li>25 likes in total</li>
+              <li>See who liked you</li>
+              <li>Advanced filters</li>
+              <li>Verified badge boost</li>
+              <li class="off">Priority support</li>
+            </ul>
+            <button class="btn btn-gold btn-block plan-btn" data-choose="gold" type="button">Upgrade to Gold</button>
+          </article>
+
+          <article class="price-card" data-plan="premium">
+            <div class="plan-name">Premium</div>
+            <p class="plan-tag">The complete LoveConnect experience</p>
+            <div class="price"><span class="currency">$</span><span class="amount" data-monthly="39" data-yearly="27">39</span><span class="per">/ month</span></div>
+            <ul class="features">
+              <li>Everything in Gold</li>
+              <li>Unlimited likes</li>
+              <li>Profile spotlight weekly</li>
+              <li>Incognito browsing</li>
+              <li>Dedicated match advisor</li>
+              <li>Priority 24/7 support</li>
+            </ul>
+            <button class="btn btn-primary btn-block plan-btn" data-choose="premium" type="button">Go Premium</button>
+          </article>
+        </div>
+
+        <p class="demo-note center">Demo only: choosing a plan simply changes your plan in this browser. No real payment or account is created.</p>
+
+        <div class="faq">
+          <h2>Frequently asked questions</h2>
+          <details>
+            <summary>Can I change or cancel my plan at any time?</summary>
+            <p>Yes. In a real product you could switch plans or cancel whenever you like. In this demo, picking Free again resets your plan instantly.</p>
+          </details>
+          <details>
+            <summary>Is my information kept private?</summary>
+            <p>Privacy is a core value of LoveConnect. This project is a frontend-only demo, so nothing you type is sent anywhere.</p>
+          </details>
+          <details>
+            <summary>Are the profiles real?</summary>
+            <p>No. Every profile on this website is fictional and created only to demonstrate the interface.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo logo-light" data-page="home">
+          <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28S3 20.2 3 11.6C3 7.4 6.2 4.5 9.9 4.5c2.5 0 4.7 1.3 6.1 3.4 1.4-2.1 3.6-3.4 6.1-3.4 3.7 0 6.9 2.9 6.9 7.1C29 20.2 16 28 16 28z" fill="currentColor"/></svg>
+          <span>Love<em>Connect</em></span>
+        </a>
+        <p>A premium international dating experience built for meaningful relationships.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="#home" data-page="home">Home</a>
+        <a href="#discover" data-page="discover">Discover</a>
+        <a href="#matches" data-page="matches">Matches</a>
+        <a href="#membership" data-page="membership">Membership</a>
+      </div>
+      <div>
+        <h4>Safety</h4>
+        <a href="#safety" id="footerSafety">Trust &amp; Safety</a>
+        <a href="#membership" data-page="membership">Plans</a>
+        <a href="#home" data-page="home">Community values</a>
+      </div>
+      <div>
+        <h4>Demo notice</h4>
+        <p class="small">LoveConnect is a frontend portfolio project. All profiles, names and stories are fictional. No data is collected or stored on a server.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© <span id="year"></span> LoveConnect · Designed &amp; built as a frontend demo</div>
+    </div>
+  </footer>
+
+  <!-- ============ AUTH MODAL ============ -->
+  <div class="modal" id="authModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog auth-dialog">
+      <button class="modal-close" data-close-modal aria-label="Close" type="button">×</button>
+      <div class="auth-side">
+        <img src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=800&q=80" alt="A couple walking together hand in hand" />
+        <div class="auth-side-overlay">
+          <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28S3 20.2 3 11.6C3 7.4 6.2 4.5 9.9 4.5c2.5 0 4.7 1.3 6.1 3.4 1.4-2.1 3.6-3.4 6.1-3.4 3.7 0 6.9 2.9 6.9 7.1C29 20.2 16 28 16 28z" fill="currentColor"/></svg>
+          <p>"The best relationships begin with an honest hello."</p>
+        </div>
+      </div>
+      <div class="auth-main">
+        <div class="auth-tabs" role="tablist">
+          <button type="button" role="tab" class="active" data-auth-tab="login" id="tabLogin">Login</button>
+          <button type="button" role="tab" data-auth-tab="signup" id="tabSignup">Sign Up</button>
+        </div>
+        <h2 id="authTitle">Welcome back</h2>
+        <p class="auth-sub" id="authSub">Sign in to continue your journey.</p>
+
+        <form id="loginForm" class="auth-form" novalidate>
+          <div class="field">
+            <label for="loginEmail">Email</label>
+            <input type="email" id="loginEmail" placeholder="you@example.com" autocomplete="email" required />
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="loginPass">Password</label>
+            <input type="password" id="loginPass" placeholder="Your password" autocomplete="current-password" required />
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Log In</button>
+          <p class="switch">New here? <button type="button" class="link" data-auth-tab="signup">Create an account</button></p>
+        </form>
+
+        <form id="signupForm" class="auth-form" novalidate hidden>
+          <div class="field">
+            <label for="signName">First name</label>
+            <input type="text" id="signName" placeholder="Your first name" autocomplete="given-name" required />
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="signEmail">Email</label>
+            <input type="email" id="signEmail" placeholder="you@example.com" autocomplete="email" required />
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="signAge">Age</label>
+              <input type="number" id="signAge" min="18" max="99" placeholder="18+" required />
+              <small class="error" aria-live="polite"></small>
+            </div>
+            <div class="field">
+              <label for="signPass">Password</label>
+              <input type="password" id="signPass" placeholder="Min. 6 characters" autocomplete="new-password" required />
+              <small class="error" aria-live="polite"></small>
+            </div>
+          </div>
+          <label class="check">
+            <input type="checkbox" id="signTerms" />
+            <span>I am 18 or older and agree to the demo terms.</span>
+          </label>
+          <small class="error" id="termsError" aria-live="polite"></small>
+          <button class="btn btn-primary btn-block" type="submit">Create Account</button>
+          <p class="switch">Already a member? <button type="button" class="link" data-auth-tab="login">Log in</button></p>
+        </form>
+
+        <p class="auth-note">Frontend demo only. No real authentication, and nothing is sent or stored on a server.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ PLAN CONFIRM MODAL ============ -->
+  <div class="modal" id="planModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="planTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog small-dialog">
+      <button class="modal-close" data-close-modal aria-label="Close" type="button">×</button>
+      <div class="plan-modal-icon" id="planModalIcon">★</div>
+      <h2 id="planTitle">Confirm your plan</h2>
+      <p id="planModalText" class="auth-sub"></p>
+      <div class="plan-summary" id="planSummary"></div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" data-close-modal type="button">Cancel</button>
+        <button class="btn btn-primary" id="confirmPlan" type="button">Confirm (demo)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ PROFILE MODAL ============ -->
+  <div class="modal" id="profileModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pmName">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog profile-dialog">
+      <button class="modal-close" data-close-modal aria-label="Close" type="button">×</button>
+      <div class="pm-photo" id="pmPhoto"></div>
+      <div class="pm-body">
+        <h2 id="pmName"></h2>
+        <p class="pm-meta" id="pmMeta"></p>
+        <p id="pmBio"></p>
+        <div class="tags" id="pmTags"></div>
+        <div class="modal-actions left">
+          <button class="btn btn-primary" id="pmLike" type="button"></button>
+          <button class="btn btn-ghost" data-close-modal type="button">Close</button>
+        </div>
+        <p class="demo-note">Fictional demo profile.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
